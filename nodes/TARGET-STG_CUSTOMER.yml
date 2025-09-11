@@ -1,0 +1,152 @@
+fileVersion: 1
+id: 340e98a1-e615-40c5-9b36-217b6b103ca6
+name: STG_CUSTOMER
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: Customer data as defined by TPC-H
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 86fa29ab-0f1c-4924-a542-c66c7ae99465
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: C_CUSTKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: fa6ab23c-22f6-445f-a162-faeda11474b9
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 3bfb8b84-4cd7-42e7-8950-f72198c400ac
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: VARCHAR(25)
+        description: ""
+        name: C_NAME
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 3699bc8b-ba61-4e67-a361-14e173baa59f
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 2523ad78-d249-406c-97b6-5d68aec7dcf2
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: VARCHAR(40)
+        description: ""
+        name: C_ADDRESS
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9f821dae-493a-493a-bf34-75af8e321660
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 11ff3fad-b3d2-484b-9ef2-2a15ea541c2e
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: C_NATIONKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 23910061-00c0-4365-872d-aeead8da73ca
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5035409f-425f-4ed6-af7c-d833165516df
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: VARCHAR(15)
+        description: ""
+        name: C_PHONE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 3758d560-00d6-43d4-8ad4-8cad3864b59b
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e47207ec-7718-4521-873c-56e1b6c8d767
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: C_ACCTBAL
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 237fefff-6fde-48f9-b999-b0ebbc360190
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: b0e5d587-93f1-4d96-a503-ef4b8a163a7f
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: VARCHAR(10)
+        description: ""
+        name: C_MKTSEGMENT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 86d12877-0f1d-414c-853f-90f9ecc9dd1d
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 5f5a5f3b-b0dc-4426-aff0-cc04c883a535
+          stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        config: {}
+        dataType: VARCHAR(117)
+        description: ""
+        name: C_COMMENT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 42518d44-3dc2-4f72-92af-a3a2494174e8
+                stepCounter: 088efc52-b0b1-4d11-bc5e-727b210f3976
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          CUSTOMER: 088efc52-b0b1-4d11-bc5e-727b210f3976
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: CUSTOMER
+        join:
+          joinCondition: FROM {{ ref('SRC', 'CUSTOMER') }} "CUSTOMER"
+        name: STG_CUSTOMER
+        noLinkRefs: []
+  name: STG_CUSTOMER
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node

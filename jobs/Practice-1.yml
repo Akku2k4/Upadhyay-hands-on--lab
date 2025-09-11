@@ -1,0 +1,6 @@
+excludeSelector: ""
+fileVersion: 1
+id: "1"
+includeSelector: "{ location: TARGET name: FCT_LINEITEM_ORDERS2_LOOKUP }"
+name: Practice
+type: Job

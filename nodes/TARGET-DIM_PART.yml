@@ -1,0 +1,284 @@
+fileVersion: 1
+id: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+name: DIM_PART
+operation:
+  config:
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+  database: ""
+  deployEnabled: true
+  description: Part data as defined by TPC-H
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 279e6d28-1b84-4e0a-b3d3-33e8820fd087
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        isSurrogateKey: true
+        name: DIM_PART_KEY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: ae6b5e4f-4b42-4c72-a5ab-ffa45cc8f8f3
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        isBusinessKey: true
+        name: P_PARTKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: cca889b7-ad34-4cde-b868-db0c0171fe44
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e1087656-782b-4b5c-aa92-85ed8c534d15
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: VARCHAR(55)
+        description: ""
+        name: P_NAME
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9999b270-71fe-4779-8555-f3bb47d90dfc
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 8238cbdc-dc12-4ba7-b052-2a69b39f6b61
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: VARCHAR(25)
+        description: ""
+        name: P_MFGR
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 4f7e2c48-dd26-4b66-91d6-811ae9979340
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f5c13f63-9efa-44b1-8611-db499323d25c
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: VARCHAR(10)
+        description: ""
+        name: P_BRAND
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 3256e184-5f22-4d6f-b9a3-567233bd0cee
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 4c6b9ade-69c6-4271-be69-c771f75ce9e1
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: VARCHAR(25)
+        description: ""
+        name: P_TYPE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: d9400e9e-a4b1-4252-923f-b08da3f01022
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: ee923f5d-46d3-41f8-b25c-9209affb8b42
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: P_SIZE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: a2414c36-b505-413c-bddd-ee7ea9b43d86
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 8b694e8c-b959-48f4-b068-b3f6f678ab33
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: VARCHAR(10)
+        description: ""
+        name: P_CONTAINER
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 3669fcac-6802-4959-895e-0aa94131d1c3
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f03a49ee-35c3-40d1-9def-55e237cd41ad
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: P_RETAILPRICE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: ec264747-3184-4266-8164-1758053a0a21
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 562bfcd3-220e-4d5b-b105-7515d8a3a0d4
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: VARCHAR(23)
+        description: ""
+        name: P_COMMENT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: b96222d9-4ab1-4297-b957-41fa7ffc0654
+                stepCounter: a5be7110-a6ff-4823-b8ab-592c4fffad27
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: de037902-5d8f-483a-8c6e-d11612dd11fd
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        isSystemVersion: true
+        name: SYSTEM_VERSION
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 3471d7b2-44cc-4759-be24-86f79a63b7eb
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: VARCHAR
+        defaultValue: ""
+        description: ""
+        isSystemCurrentFlag: true
+        name: SYSTEM_CURRENT_FLAG
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: dc471d62-dd01-438c-9987-b30a5b239010
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemStartDate: true
+        name: SYSTEM_START_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST(CURRENT_TIMESTAMP AS TIMESTAMP)
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 7df253ab-00fd-406f-9c8a-0339e7b7fd71
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemEndDate: true
+        name: SYSTEM_END_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST('2999-12-31 00:00:00' AS TIMESTAMP)
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 7977df37-38d1-4660-8f60-0aad22b577b3
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemCreateDate: true
+        name: SYSTEM_CREATE_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST(CURRENT_TIMESTAMP AS TIMESTAMP)
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 321cf9a7-09fd-46d9-8a7d-441cf4ef1d7b
+          stepCounter: 5c41f030-231a-4584-bcc1-5bb4327ffc06
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemUpdateDate: true
+        name: SYSTEM_UPDATE_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST(CURRENT_TIMESTAMP AS TIMESTAMP)
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          STG_PART: a5be7110-a6ff-4823-b8ab-592c4fffad27
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: TARGET
+            nodeName: STG_PART
+        join:
+          joinCondition: FROM {{ ref('TARGET', 'STG_PART') }} "STG_PART"
+        name: DIM_PART
+        noLinkRefs: []
+  name: DIM_PART
+  overrideSQL: false
+  schema: ""
+  sqlType: Dimension
+  type: sql
+  version: 1
+type: Node

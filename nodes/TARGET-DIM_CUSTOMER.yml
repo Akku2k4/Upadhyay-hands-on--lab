@@ -1,0 +1,272 @@
+fileVersion: 1
+id: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+name: DIM_CUSTOMER
+operation:
+  config:
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+  database: ""
+  deployEnabled: true
+  description: Customer data as defined by TPC-H
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 7fbecfb6-db49-4cd8-8df4-5a89b49ed8ed
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        isSurrogateKey: true
+        name: DIM_CUSTOMER_KEY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 326e753b-f855-47a7-b1bc-ad6ec364ab1c
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        isBusinessKey: true
+        name: C_CUSTKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 86fa29ab-0f1c-4924-a542-c66c7ae99465
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: a9c16b11-edfa-4313-9479-ec71f9cec905
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: STRING
+        description: ""
+        isChangeTracking: true
+        name: C_NAME
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 3bfb8b84-4cd7-42e7-8950-f72198c400ac
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: UPPER("STG_CUSTOMER"."C_NAME")
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 78020001-6b41-4656-947f-7b07790b6bee
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: STRING
+        description: ""
+        isChangeTracking: true
+        name: C_ADDRESS
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 2523ad78-d249-406c-97b6-5d68aec7dcf2
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: UPPER("STG_CUSTOMER"."C_ADDRESS")
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 27fab15b-c1df-4e33-8aa8-d62150b57bad
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: C_NATIONKEY
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 11ff3fad-b3d2-484b-9ef2-2a15ea541c2e
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 84816a98-afd3-48ab-82ee-a766417d377e
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: STRING
+        description: ""
+        name: C_PHONE
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5035409f-425f-4ed6-af7c-d833165516df
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: UPPER("STG_CUSTOMER"."C_PHONE")
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: d2238df7-cab4-4886-a47b-ba01776d457d
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: NUMBER(12,2)
+        description: ""
+        name: C_ACCTBAL
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: e47207ec-7718-4521-873c-56e1b6c8d767
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: ee7687d6-4e12-44d4-8a72-0db58b02d032
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: STRING
+        description: ""
+        name: C_MKTSEGMENT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: b0e5d587-93f1-4d96-a503-ef4b8a163a7f
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: UPPER("STG_CUSTOMER"."C_MKTSEGMENT")
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: f43e33ea-4b25-4001-894c-b350596096e2
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: STRING
+        description: ""
+        name: C_COMMENT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 5f5a5f3b-b0dc-4426-aff0-cc04c883a535
+                stepCounter: 340e98a1-e615-40c5-9b36-217b6b103ca6
+            transform: UPPER("STG_CUSTOMER"."C_COMMENT")
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 24bc46f7-f522-4052-8414-30950ccaf468
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: NUMBER
+        defaultValue: ""
+        description: ""
+        isSystemVersion: true
+        name: SYSTEM_VERSION
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: ""
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: c9811654-2dfc-4442-9fa3-186e57a6df01
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: STRING
+        defaultValue: ""
+        description: ""
+        isSystemCurrentFlag: true
+        name: SYSTEM_CURRENT_FLAG
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: UPPER({{SRC}})
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: ab250f65-dd20-4b87-8543-a5d4c59c55ae
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemStartDate: true
+        name: SYSTEM_START_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST(CURRENT_TIMESTAMP AS TIMESTAMP)
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: a8d899e8-e21f-444a-84cb-1d125f2c35ab
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemEndDate: true
+        name: SYSTEM_END_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST('2999-12-31 00:00:00' AS TIMESTAMP)
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 309f2142-2b33-4612-a864-d97b9595f236
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemCreateDate: true
+        name: SYSTEM_CREATE_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST(CURRENT_TIMESTAMP AS TIMESTAMP)
+      - acceptedValues:
+          strictMatch: true
+          values: []
+        appliedColumnTests: {}
+        columnReference:
+          columnCounter: 38dc971a-f5c4-4f2a-8280-87869988aecb
+          stepCounter: 450f0e7d-de70-414a-8d5d-53c5f4c2d66e
+        config: {}
+        dataType: TIMESTAMP
+        defaultValue: ""
+        description: ""
+        isSystemUpdateDate: true
+        name: SYSTEM_UPDATE_DATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences: []
+            transform: CAST(CURRENT_TIMESTAMP AS TIMESTAMP)
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          STG_CUSTOMER: 340e98a1-e615-40c5-9b36-217b6b103ca6
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: TARGET
+            nodeName: STG_CUSTOMER
+        join:
+          joinCondition: FROM {{ ref('TARGET', 'STG_CUSTOMER') }} "STG_CUSTOMER"
+        name: DIM_CUSTOMER
+        noLinkRefs: []
+  name: DIM_CUSTOMER
+  overrideSQL: false
+  schema: ""
+  sqlType: Dimension
+  type: sql
+  version: 1
+type: Node
