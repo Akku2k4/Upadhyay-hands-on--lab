@@ -1,0 +1,14 @@
+fileVersion: 1
+id: "21"
+mappingDefinitions:
+  LOC:
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF10
+  SRC:
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF1000
+  TARGET:
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF100
+name: Testing
+type: Environment
