@@ -407,18 +407,9 @@ operation:
       - aliases: {}
         customSQL:
           customSQL: ""
-        dependencies:
-          - locationName: WORK
-            nodeName: STG_LINEITEM
-          - locationName: WORK
-            nodeName: STG_ORDERS
+        dependencies: []
         join:
-          joinCondition: |-
-            FROM {{ ref('WORK', 'STG_LINEITEM') }} "STG_LINEITEM"
-            
-            INNER JOIN {{ ref('WORK', 'STG_ORDERS') }} "STG_ORDERS"
-            
-            ON "STG_LINEITEM"."L_ORDERKEY" = "STG_ORDERS"."O_ORDERKEY"
+          joinCondition: STG_ORDERS"."O_ORDERPRIORITY" AS SPLIT_PART('STG_ORDERS"."O_ORDERPRIORITY", '-', 1 )
         name: STG_LINEITEM_ORDERS
         noLinkRefs: []
   name: STG_LINEITEM_ORDERS

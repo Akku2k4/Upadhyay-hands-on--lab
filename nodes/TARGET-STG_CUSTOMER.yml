@@ -13,9 +13,14 @@ operation:
   description: Customer data as defined by TPC-H
   isMultisource: false
   locationName: TARGET
-  materializationType: table
+  materializationType: view
   metadata:
-    appliedNodeTests: []
+    appliedNodeTests:
+      - continueOnFailure: true
+        description: ""
+        name: Test
+        runOrder: After
+        templateString: ""
     columns:
       - appliedColumnTests: {}
         columnReference:
@@ -140,7 +145,9 @@ operation:
           - locationName: SRC
             nodeName: CUSTOMER
         join:
-          joinCondition: FROM {{ ref('SRC', 'CUSTOMER') }} "CUSTOMER"
+          joinCondition: |
+            FROM {{ ref('SRC', 'CUSTOMER') }} "CUSTOMER"
+            
         name: STG_CUSTOMER
         noLinkRefs: []
   name: STG_CUSTOMER

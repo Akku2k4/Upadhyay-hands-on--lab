@@ -1,5 +1,14 @@
 fileVersion: 1
 id: "22"
-mappingDefinitions: {}
+mappingDefinitions:
+  LOC:
+    database: UPADHYAY
+    schema: UPADHYAY_WORKDEV
+  SRC:
+    database: UPADHYAY
+    schema: SRC
+  TARGET:
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF100
 name: New Environment
 type: Environment
